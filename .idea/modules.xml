@@ -18,6 +18,8 @@
       <module fileurl="file://$PROJECT_DIR$/04_oop_methods_wuerfel/04_oop_methods_wuerfel.iml" filepath="$PROJECT_DIR$/04_oop_methods_wuerfel/04_oop_methods_wuerfel.iml" />
       <module fileurl="file://$PROJECT_DIR$/04_oop_static_schueler/04_oop_static_schueler.iml" filepath="$PROJECT_DIR$/04_oop_static_schueler/04_oop_static_schueler.iml" />
       <module fileurl="file://$PROJECT_DIR$/05_uml_warenkorb/05_uml_warenkorb.iml" filepath="$PROJECT_DIR$/05_uml_warenkorb/05_uml_warenkorb.iml" />
+      <module fileurl="file://$PROJECT_DIR$/06_oop_vererbung_intro/06_oop_vererbung_intro.iml" filepath="$PROJECT_DIR$/06_oop_vererbung_intro/06_oop_vererbung_intro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/06_oop_vererbung_schueler/06_oop_vererbung_schueler.iml" filepath="$PROJECT_DIR$/06_oop_vererbung_schueler/06_oop_vererbung_schueler.iml" />
       <module fileurl="file://$PROJECT_DIR$/htlwienwest_4bbif_pos01_2026.iml" filepath="$PROJECT_DIR$/htlwienwest_4bbif_pos01_2026.iml" />
     </modules>
   </component>
